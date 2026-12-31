@@ -20,14 +20,15 @@ Internal tools, web apps and automation. Studying Information Systems Security.
     <td width="50%" valign="top">
       <strong>Tournament platform</strong><br>
       Registrations, community &amp; game statistics.<br><br>
-      <a href="https://vinnik.tech/projects/competition-platform">Case</a> · <a href="https://github.com/lpddd143/f5-tournaments-docs">Docs</a> · <a href="https://lpddd143.github.io/f5-tournaments-docs/">API</a>
+      <a href="https://vinnik.tech/projects/competition-platform">Leaderboard case</a> · <a href="https://github.com/lpddd143/f5-tournaments-docs">Mini App docs</a> · <a href="https://lpddd143.github.io/f5-tournaments-docs/">Mini App API</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>CRM analytics</strong><br>
-      Campaign analysis &amp; reporting.<br><br>
-      <a href="https://vinnik.tech/projects/operations-analytics">Case study</a>
+      <strong>CRM Manager</strong><br>
+      Windows CRM, Excel imports, campaigns &amp; recovery.<br><br>
+      <a href="https://vinnik.tech/projects/crm-manager">Case</a> · <a href="https://github.com/lpddd143/crm-manager-docs">Docs</a> · <a href="https://lpddd143.github.io/crm-manager-docs/">API</a><br>
+      <a href="https://vinnik.tech/projects/operations-analytics">Excel attribution case</a>
     </td>
     <td width="50%" valign="top">
       <strong>Review automation</strong><br>
